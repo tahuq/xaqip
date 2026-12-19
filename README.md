@@ -29,7 +29,7 @@ Zero dependencies; requires Python 3.10 or newer.
 ## Quick start
 
 ```sh
-python -m xaqip sample.zip
+python3 src/main.py sample.zip
 ```
 
 From code:
